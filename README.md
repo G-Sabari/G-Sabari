@@ -1,246 +1,186 @@
-
 <div align="center">
 
-# 👋 Hello Buddy, I'm Sabari
+# Sabari G
 
-### 💻 Software Engineer • Java Full Stack Developer • Problem Solver
+### Aspiring Software Engineer · Full-Stack Developer
 
-<p>
-Building scalable web applications and continuously improving through projects, DSA, and System Design.
-</p>
+B.Tech Information Technology (Honors) · Class of 2027 · CGPA **7.83 / 10**
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Java+Full+Stack+Developer;Spring+Boot+Developer;React+Developer;Problem+Solver;Always+Learning+New+Technologies🚀" />
+[![Live Portfolio](https://img.shields.io/badge/Live_Portfolio-Visit-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://sabarijavadeveloper.vercel.app/)
+[![Resume](https://img.shields.io/badge/Resume-Download-070B14?style=for-the-badge&logo=readthedocs&logoColor=white)](https://sabarijavadeveloper.vercel.app/assets/sabari-resume.pdf)
 
-<br><br>
+[![GitHub](https://img.shields.io/badge/GitHub-G--Sabari-181717?logo=github)](https://github.com/G-Sabari)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-sabari--profile-0A66C2)](https://www.linkedin.com/in/sabari-profile)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Sabari__developer-FFA116?logo=leetcode&logoColor=white)](https://leetcode.com/u/Sabari_developer/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?logo=gmail&logoColor=white)](mailto:sabarideveloperofficial@gmail.com)
 
-<img src="https://komarev.com/ghpvc/?username=G-Sabari&style=for-the-badge&color=0ea5e9"/>
-
-<img src="https://img.shields.io/github/followers/G-Sabari?style=for-the-badge&logo=github&color=2563eb"/>
-
-<img src="https://img.shields.io/github/stars/G-Sabari?style=for-the-badge&logo=github&color=f59e0b"/>
+**Open to 2027 Software Engineering roles**
 
 </div>
 
 ---
 
-# 👨‍💻 About Me
+## 👋 About
 
-- 🎓 Final Year B.Tech Information Technology Student
-- 💻 Java Full Stack Developer
-- 🌱 Currently learning Spring Boot, React, MySQL & System Design
-- 📚 Solving Data Structures & Algorithms Daily
-- 🚀 Building Real-World Full Stack Applications
-- 🎯 Goal: Software Engineer @ Product-Based Company (2027)
+I am a B.Tech IT (Honors) student at **St. Peter's College of Engineering and Technology**, Avadi, graduating in **May 2027**. I build maintainable full-stack applications with **Java, Spring Boot, React.js, Python and SQL**, backed by regular Data Structures & Algorithms practice.
 
----
+This repository contains the source of my personal portfolio, designed so recruiters can review my work quickly.
 
-# 🚀 Tech Stack
-
-### 💻 Languages
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=java,javascript,html,css,sql&theme=dark"/>
-</p>
-
-### 🎨 Frontend
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap&theme=dark"/>
-</p>
-
-### ⚙ Backend
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=spring,nodejs,express&theme=dark"/>
-</p>
-
-### 🗄 Database
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark"/>
-</p>
-
-### 🛠 Tools
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,figma&theme=dark"/>
-</p>
+| 🎓 CGPA | 🧩 LeetCode | 💼 Internships | 📜 Credentials |
+| :---: | :---: | :---: | :---: |
+| **7.83 / 10** | **115** solved | **2** | **10** certificates and badges |
 
 ---
 
-# 📌 Featured Projects
+## 🚀 Featured Projects
 
-## 🚀 Smart Inventory & Billing System
+### AURA: Full-Stack ERP Management System
+`React.js` `JavaScript` `Python` `SQL`
 
-Enterprise Inventory Management Application
+An Enterprise Resource Planning system that brings business operations into one platform.
 
-### Features
+- Integrated frontend, backend and relational database layers
+- Centralized, structured business data management with SQL
+- Responsive React.js interface for ERP workflows
 
-- Product Management
-- Billing & Invoice Generation
-- Sales Dashboard
-- Customer Management
-- Reports & Analytics
-- Role-Based Authentication
+### CareerMatch AI: Resume Analyzer & Job Matching App *(in progress)*
+`React.js` `Java` `Spring Boot` `Spring Security` `JWT` `MySQL` `Spring AI`
 
-**Tech Stack**
+Helps freshers check how well a resume matches a job description, find skill gaps and get actionable feedback.
 
-`Java` • `Spring Boot` • `React` • `MySQL` • `JWT`
-
----
-
-## 📈 Mini CRM
-
-Customer Relationship Management Platform
-
-### Features
-
-- Lead Management
-- Customer Dashboard
-- Sales Pipeline
-- Task Management
-- Email Notifications
-- Analytics
-
-**Tech Stack**
-
-`Java` • `Spring Boot` • `React` • `MySQL`
+- REST APIs for resume uploads, job description input and skill matching
+- JWT authentication with Spring Security
+- Spring AI integration for resume improvement suggestions
 
 ---
 
-## 🎯 SkillBridge
+## 🛠️ Technical Skills
 
-Placement Preparation Platform
-
-### Features
-
-- Resume Builder
-- ATS Resume Analyzer
-- Mock Interviews
-- Coding Practice
-- Company-wise Preparation
-- Placement Dashboard
-
-**Tech Stack**
-
-`Java` • `Spring Boot` • `React`
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | Java, JavaScript, Python, SQL |
+| **Frontend** | React.js, HTML5, CSS3, Responsive Design |
+| **Backend** | Spring Boot, Spring Security, REST APIs, JWT, Spring AI |
+| **Database** | MySQL, Database Fundamentals |
+| **Tools** | Git, GitHub, VS Code, Postman |
+| **Core CS** | DSA, OOP, Operating Systems, Computer Networks |
 
 ---
 
-# 📊 GitHub Analytics
+## 💼 Experience
 
-<p align="center">
+**Full Stack Development Intern**, Thiranex *(May 2026 – Jun 2026)*
+- Worked on web application development with React.js and JavaScript
+- Assisted with frontend features and application integration
+- Tested functionality and helped identify and fix issues
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=G-Sabari&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-
-<img height="170" src="https://streak-stats.demolab.com?user=G-Sabari&theme=tokyonight&hide_border=true"/>
-
-</p>
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=G-Sabari&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
+**Web Development Intern**, ELiteTech Intern *(Dec 2024 – Jan 2025)*
+- Completed a 4-week internship using HTML, CSS, JavaScript and React
+- Assisted in building responsive interfaces and frontend components
+- Improved interfaces through testing, debugging and UI changes
 
 ---
 
-# 📈 Contribution Graph
+## 🎓 Education
 
-<p align="center">
+| Qualification | Institution | Period | Result |
+| :--- | :--- | :--- | :--- |
+| **B.Tech IT (Honors)** | St. Peter's College of Engineering and Technology (Autonomous), affiliated to Anna University | 2023 – 2027 | CGPA 7.83 (up to Sem VI), 139 credits |
+| **HSC (XII)** | Government Higher Secondary School, Ulagappampalayam | 2022 – 2023 | 449 / 600 (75%), Computer Science 90 / 100 |
+| **SSLC (X)** | Government High School, Kumaramangalam | 2020 – 2021 | All Pass (COVID-19 batch) |
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=G-Sabari&theme=tokyo-night&hide_border=true"/>
-
-</p>
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=G-Sabari&theme=algolia&no-frame=true&column=6"/>
-
-</p>
+**Semester GPA:** Sem I `7.50` → Sem III `7.89` → Sem IV `7.89` → Sem V `7.91` → Sem VI `8.29`
 
 ---
 
-# 🐍 Contribution Snake
+## 🧩 Problem Solving
 
-> Enable the GitHub Action to display this animation.
+**LeetCode [@Sabari_developer](https://leetcode.com/u/Sabari_developer/)**
 
-<p align="center">
+| Solved | Easy | Medium | Hard | Submissions (past year) | Active Days | Max Streak |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **115** | 76 | 38 | 1 | 395 | 128 | 23 |
 
-<img src="https://raw.githubusercontent.com/G-Sabari/G-Sabari/output/github-contribution-grid-snake-dark.svg"/>
-
-</p>
-
----
-
-# 💻 Coding Profiles
-
-- 💛 LeetCode → https://leetcode.com/u/Sabari_developer/
-- 💚 HackerRank → https://www.hackerrank.com/YOUR_USERNAME
-- 💙 CodeChef → https://www.codechef.com/users/YOUR_USERNAME
-- ❤️ Codeforces → https://codeforces.com/profile/YOUR_USERNAME
+🏅 **50 Days Badge 2026** · 🏅 **100 Days Badge 2026**
 
 ---
 
-# 🌐 Connect With Me
+## 📜 Certifications & Badges
 
-<p align="center">
-
-<a href="https://linkedin.com/in/YOUR_LINKEDIN">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
-
-<a href="mailto:YOUR_EMAIL">
-<img src="https://skillicons.dev/icons?i=gmail"/>
-</a>
-
-<a href="https://github.com/G-Sabari">
-<img src="https://skillicons.dev/icons?i=github"/>
-</a>
-
-</p>
+| Credential | Issuer | Verify |
+| :--- | :--- | :---: |
+| Artificial Intelligence (270 Hours) | Reliance Foundation · Skill India | On portfolio |
+| Artificial Intelligence Fundamentals | IBM SkillsBuild | [Credly](https://www.credly.com/go/yn6fsExJ) |
+| Problem Solving and Process Controls | IBM SkillsBuild | [Credly](https://www.credly.com/go/m5fwWTMX) |
+| Communication and Personality Dynamics | IBM SkillsBuild | [Credly](https://www.credly.com/go/4JY4idyy) |
+| Python Development with ChatGPT: Fullstack App Development | Coursera Project Network | [Coursera](https://coursera.org/verify/1VDZE914MCWA) |
+| HTML and CSS for Beginners: Basic to Advance | Udemy | [Udemy](https://ude.my/UC-1b99cd4d-6796-419d-a877-5d617fac628e) |
+| Web Development Internship (4 Weeks) | ELiteTech Intern | On portfolio |
+| Python Express 2024 Workshop | Marcello Tech | On portfolio |
+| 50 Days Badge 2026 | LeetCode | [Profile](https://leetcode.com/u/Sabari_developer/) |
+| 100 Days Badge 2026 | LeetCode | [Profile](https://leetcode.com/u/Sabari_developer/) |
 
 ---
 
-# 🎯 Current Focus
+## ✨ Portfolio Features
+
+- **Recruiter-first layout** with 9 sections built for fast scanning
+- **Dark navy and electric blue design** with a persistent Dark / Light toggle
+- **Fully responsive** across desktop, tablet and mobile, with `prefers-reduced-motion` support
+- **Academic records viewer** with privacy-conscious preview cards and an inline PDF modal
+- **Filterable certificate gallery** with official verification links
+- **Contact form** with client-side validation, powered by EmailJS
+- **Built-in Q&A assistant** for quick recruiter questions
+- **SEO and accessibility** support: semantic HTML, Open Graph tags, skip link, ARIA labels and keyboard navigation
+
+---
+
+## ⚙️ Built With
+
+- **HTML5** for semantic, accessible markup
+- **CSS3** with custom properties, Grid and Flexbox
+- **Vanilla JavaScript (ES6)** with no framework or build step
+- **EmailJS** and **Google Fonts** (Plus Jakarta Sans, Inter, JetBrains Mono)
+
+## 📁 Project Structure
 
 ```text
-✓ Java
-✓ Spring Boot
-✓ React
-✓ MySQL
-✓ REST APIs
-✓ JWT Authentication
-✓ DSA
-✓ System Design
-✓ Docker
-✓ AWS
+my_portfolio/
+├── index.html              # Semantic markup and SEO metadata
+├── style.css               # Design system
+├── script.js               # Theme, nav, filters, viewer, EmailJS, Q&A
+├── README.md
+└── assets/
+    ├── favicon.svg
+    ├── sabari-profile.jpg
+    ├── sabari-resume.pdf
+    └── documents/
+        ├── academic/       # Marksheet PDFs
+        └── certificates/   # Certificates and badges
 ```
 
----
+## 💻 Run Locally
 
-# 📚 2026 Goals
+```bash
+git clone https://github.com/G-Sabari/my_portfolio.git
+cd my_portfolio
+python -m http.server 8000
+```
 
-- ✅ Solve 500+ DSA Problems
-- ✅ Build 3 Production-Level Projects
-- ✅ Master Spring Boot
-- ✅ Learn Docker
-- ✅ Learn AWS
-- ✅ Learn Microservices
-- ✅ Crack a Product-Based Company
+Open `http://localhost:8000` in your browser.
+
+## 🌐 Deployment
+
+The live site is hosted on **Vercel**. As a static site, it can also be deployed to Netlify or GitHub Pages with no build command.
 
 ---
 
 <div align="center">
 
-## 💬 Developer Quote
+### 📬 Let's Connect
 
-> **"Great software is built one commit at a time."**
+[sabarideveloperofficial@gmail.com](mailto:sabarideveloperofficial@gmail.com) · Avadi, Tamil Nadu, India
 
-## ⭐ Thanks for visiting my GitHub Profile!
+© 2026 Sabari G
 
 </div>
